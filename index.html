@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Azores Academic Clinical Centre (CACA)</title>
+  <meta name="description" content="Institutional landing page for the Azores Academic Clinical Centre (CACA)." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <div class="brand">
+        <img class="brand__logo" src="assets/logo.png" alt="Centro Académico Clínico dos Açores logo" width="325" height="80" />
+      </div>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#research">Research Areas</a></li>
+          <li><a href="#partners">Partners</a></li>
+          <li><a href="#opportunities">Opportunities</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="hero__media" role="img" aria-label="Azores landscape">
+        <img class="hero__img" src="assets/hero.png" alt="Azores landscape coast and mountains" />
+        <div class="hero__overlay"></div>
+
+        <div class="container">
+          <div class="hero__content">
+            <h1 id="hero-title">Advancing Health<br><span>and Science</span> in the Azores</h1>
+            <p>Bringing together academia, healthcare, and research for a healthier future.</p>
+            <a class="btn" href="#research">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="section section--curve" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <h2 class="section__title" id="research-title">Research Areas</h2>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__icon">
+              <img src="assets/icon-ehealth.png" alt="" width="70" height="70" />
+            </div>
+            <h3 class="card__title">e-Health</h3>
+            <p class="card__text">Innovative digital health solutions and telemedicine.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <img src="assets/icon-ai.png" alt="" width="70" height="70" />
+            </div>
+            <h3 class="card__title">Artificial Intelligence in Health</h3>
+            <p class="card__text">AI applications for medical diagnostics and patient care.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <img src="assets/icon-epi.png" alt="" width="70" height="70" />
+            </div>
+            <h3 class="card__title">Epidemiology</h3>
+            <p class="card__text">Studies on public health and disease prevention.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="section section--tint" id="partners" aria-labelledby="partners-title">
+      <div class="container">
+        <h2 class="section__title" id="partners-title">Our Partners</h2>
+
+        <div class="partner-row" role="list" aria-label="Partners list">
+          <div class="partner" role="listitem">
+            <img src="assets/partner-1.png" alt="Azores University" />
+          </div>
+          <div class="partner" role="listitem">
+            <img src="assets/partner-2.png" alt="Hospital São Miguel" />
+          </div>
+          <div class="partner" role="listitem">
+            <img src="assets/partner-3.png" alt="Research Center Atlântida" />
+          </div>
+          <div class="partner" role="listitem">
+            <img src="assets/partner-4.png" alt="Saúde Açores" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opportunities  -->
+    <section class="section section--blue" id="opportunities" aria-labelledby="opp-title">
+      <div class="container">
+        <h2 class="section__title section__title--light" id="opp-title">Opportunities</h2>
+        <p class="section__subtitle section__subtitle--light">
+          Join our internships, research projects, and scholarship programs.
+        </p>
+
+        <div class="grid grid--4">
+          <article class="card card--compact">
+            <h3 class="card__title card__title--small">Telemedicine Internship</h3>
+            <p class="card__text">Hands-on experience in virtual care.</p>
+          </article>
+
+          <article class="card card--compact">
+            <h3 class="card__title card__title--small">UX Research Project</h3>
+            <p class="card__text">User experience studies and analysis.</p>
+          </article>
+
+          <article class="card card--compact">
+            <h3 class="card__title card__title--small">AI Diagnostics Thesis</h3>
+            <p class="card__text">Research on AI in medical diagnostics.</p>
+          </article>
+
+          <article class="card card--compact">
+            <h3 class="card__title card__title--small">Data Interoperability Grant</h3>
+            <p class="card__text">Funding for health data integration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 class="section__title" id="contact-title">Contact Us</h2>
+
+        <div class="contact-grid">
+          <form class="form" aria-label="Static contact form">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" type="text" name="name" autocomplete="name" placeholder="Your name" />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" autocomplete="email" placeholder="you@example.com" />
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" type="text" name="subject" placeholder="Topic" />
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Write your message..."></textarea>
+            </div>
+
+            <!-- Static only -->
+            <button class="btn btn--dark" type="button" aria-disabled="true">Send Message</button>
+          </form>
+
+          <aside class="visit" aria-label="Visit information">
+            <h3 class="visit__title">Visit Us</h3>
+
+            <ul class="visit__list">
+              <li><span class="visit__icon" aria-hidden="true">📍</span> Ponta Delgada, São Miguel, Azores</li>
+              <li><span class="visit__icon" aria-hidden="true">✉️</span> <a href="mailto:info@ccaazores.pt">info@ccaazores.pt</a></li>
+              <li><span class="visit__icon" aria-hidden="true">📞</span> <a href="tel:+351296123456">+351 296 123 456</a></li>
+            </ul>
+
+            <div class="visit__map">
+              <img src="assets/map.png" alt="Static map of São Miguel island" />
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Centro Académico Clínico dos Açores. All rights reserved.</p>
+      <p class="footer__muted">University of the Azores — Web Technologies — Academic Year 2025/2026</p>
+      <p class="footer__links">
+        <a href="#" aria-disabled="true">Privacy Policy</a> |
+        <a href="#" aria-disabled="true">Accessibility</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
